@@ -7,9 +7,7 @@ import org.springframework.boot.test.context.SpringBootTest
 @Disabled("Disabled until we have a proper test")
 @SpringBootTest
 class NearbyeBazaarApplicationTests {
-
-	@Test
-	fun contextLoads() {
-	}
-
+    @Test
+    fun contextLoads() {
+    }
 }

@@ -7,5 +7,5 @@ import org.springframework.boot.runApplication
 class NearbyeBazaarApplication
 
 fun main(args: Array<String>) {
-	runApplication<NearbyeBazaarApplication>(*args)
+    runApplication<NearbyeBazaarApplication>(*args)
 }
