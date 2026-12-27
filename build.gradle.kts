@@ -6,6 +6,7 @@ plugins {
     kotlin("plugin.jpa") version "2.4.21"
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     jacoco
+	id("org.sonarqube") version "7.6.0.18749"
 }
 
 group = "cz.nearbye"
@@ -51,6 +52,15 @@ kotlin {
 
 ktlint {
     version.set("2.0.0")
+}
+
+sonar {
+    properties {
+        property("sonar.projectKey", "mkprojects_nearbye-bazaar")
+        property("sonar.organization", "mkprojects")
+        property("sonar.host.url", "https://sonarcloud.io")
+        property("sonar.coverage.jacoco.xmlReportPaths", "build/reports/jacoco/test/jacocoTestReport.xml")
+    }
 }
 
 tasks.withType<Test> {
