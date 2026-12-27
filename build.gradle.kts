@@ -6,7 +6,7 @@ plugins {
     kotlin("plugin.jpa") version "2.4.21"
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     jacoco
-	id("org.sonarqube") version "7.6.0.18749"
+    id("org.sonarqube") version "7.6.0.18749"
 }
 
 group = "cz.nearbye"
