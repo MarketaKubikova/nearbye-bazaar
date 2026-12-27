@@ -19,7 +19,7 @@ NearBye is a learning and portfolio project. The goal is to practise owning a we
 Planned next: PostGIS for distance search, pgvector for search by image, and an AI listing assistant that pre-fills title, category and description from a photo — always confirmed by the user before anything is saved.
 
 ## Running locally
-```python
+```console
 docker compose up -d   # PostgreSQL
 ./gradlew bootRun      # http://localhost:8080
 ```
