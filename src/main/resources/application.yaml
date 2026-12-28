@@ -1,3 +1,13 @@
 spring:
   application:
     name: nearbye-bazaar
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/nearbye}
+    username: ${SPRING_DATASOURCE_USERNAME:nearbye}
+    password: ${SPRING_DATASOURCE_PASSWORD:nearbye}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
